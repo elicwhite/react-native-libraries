@@ -1567,3 +1567,6 @@
 [submodule "libraries/wumke/react-native-exit-app"]
 	path = libraries/wumke/react-native-exit-app
 	url = https://github.com/wumke/react-native-exit-app.git
+[submodule "libraries/software-mansion-labs/react-native-detour"]
+	path = libraries/software-mansion-labs/react-native-detour
+	url = https://github.com/software-mansion-labs/react-native-detour.git
