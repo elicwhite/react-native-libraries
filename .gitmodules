@@ -1570,3 +1570,6 @@
 [submodule "libraries/software-mansion-labs/react-native-detour"]
 	path = libraries/software-mansion-labs/react-native-detour
 	url = https://github.com/software-mansion-labs/react-native-detour.git
+[submodule "libraries/appandflow/react-native-reserved-regions"]
+	path = libraries/appandflow/react-native-reserved-regions
+	url = https://github.com/appandflow/react-native-reserved-regions.git
