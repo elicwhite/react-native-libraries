@@ -1573,3 +1573,6 @@
 [submodule "libraries/appandflow/react-native-reserved-regions"]
 	path = libraries/appandflow/react-native-reserved-regions
 	url = https://github.com/appandflow/react-native-reserved-regions.git
+[submodule "libraries/callstackincubator/react-native-grab"]
+	path = libraries/callstackincubator/react-native-grab
+	url = https://github.com/callstackincubator/react-native-grab.git
