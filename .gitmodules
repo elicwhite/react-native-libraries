@@ -1576,3 +1576,6 @@
 [submodule "libraries/callstackincubator/react-native-grab"]
 	path = libraries/callstackincubator/react-native-grab
 	url = https://github.com/callstackincubator/react-native-grab.git
+[submodule "libraries/DorianMazur/react-native-screen-choreography"]
+	path = libraries/DorianMazur/react-native-screen-choreography
+	url = https://github.com/DorianMazur/react-native-screen-choreography.git
