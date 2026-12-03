@@ -1579,3 +1579,6 @@
 [submodule "libraries/DorianMazur/react-native-screen-choreography"]
 	path = libraries/DorianMazur/react-native-screen-choreography
 	url = https://github.com/DorianMazur/react-native-screen-choreography.git
+[submodule "libraries/phamfoo/react-native-easing-gradient"]
+	path = libraries/phamfoo/react-native-easing-gradient
+	url = https://github.com/phamfoo/react-native-easing-gradient.git
