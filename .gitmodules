@@ -1582,3 +1582,9 @@
 [submodule "libraries/phamfoo/react-native-easing-gradient"]
 	path = libraries/phamfoo/react-native-easing-gradient
 	url = https://github.com/phamfoo/react-native-easing-gradient.git
+[submodule "libraries/Iterable/react-native-sdk"]
+	path = libraries/Iterable/react-native-sdk
+	url = https://github.com/Iterable/react-native-sdk.git
+[submodule "libraries/WookieFPV/expo-build-disk-cache"]
+	path = libraries/WookieFPV/expo-build-disk-cache
+	url = https://github.com/WookieFPV/expo-build-disk-cache.git
