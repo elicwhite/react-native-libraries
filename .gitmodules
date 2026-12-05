@@ -1588,3 +1588,6 @@
 [submodule "libraries/WookieFPV/expo-build-disk-cache"]
 	path = libraries/WookieFPV/expo-build-disk-cache
 	url = https://github.com/WookieFPV/expo-build-disk-cache.git
+[submodule "libraries/cometchat/cometchat-uikit-react-native"]
+	path = libraries/cometchat/cometchat-uikit-react-native
+	url = https://github.com/cometchat/cometchat-uikit-react-native.git
