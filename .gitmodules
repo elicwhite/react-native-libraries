@@ -1591,3 +1591,6 @@
 [submodule "libraries/cometchat/cometchat-uikit-react-native"]
 	path = libraries/cometchat/cometchat-uikit-react-native
 	url = https://github.com/cometchat/cometchat-uikit-react-native.git
+[submodule "libraries/realimposter/react-native-animated-glow"]
+	path = libraries/realimposter/react-native-animated-glow
+	url = https://github.com/realimposter/react-native-animated-glow.git
