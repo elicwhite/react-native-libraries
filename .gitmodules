@@ -1594,3 +1594,9 @@
 [submodule "libraries/realimposter/react-native-animated-glow"]
 	path = libraries/realimposter/react-native-animated-glow
 	url = https://github.com/realimposter/react-native-animated-glow.git
+[submodule "libraries/instantdb/instant"]
+	path = libraries/instantdb/instant
+	url = https://github.com/instantdb/instant.git
+[submodule "libraries/naoufal/react-native-touch-id"]
+	path = libraries/naoufal/react-native-touch-id
+	url = https://github.com/naoufal/react-native-touch-id.git
