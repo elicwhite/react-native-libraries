@@ -1600,3 +1600,6 @@
 [submodule "libraries/naoufal/react-native-touch-id"]
 	path = libraries/naoufal/react-native-touch-id
 	url = https://github.com/naoufal/react-native-touch-id.git
+[submodule "libraries/reactnativecn/react-native-update"]
+	path = libraries/reactnativecn/react-native-update
+	url = https://github.com/reactnativecn/react-native-update.git
