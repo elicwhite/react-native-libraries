@@ -1603,3 +1603,6 @@
 [submodule "libraries/reactnativecn/react-native-update"]
 	path = libraries/reactnativecn/react-native-update
 	url = https://github.com/reactnativecn/react-native-update.git
+[submodule "libraries/react/react-native-web"]
+	path = libraries/react/react-native-web
+	url = https://github.com/react/react-native-web.git
