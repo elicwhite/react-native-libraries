@@ -1606,3 +1606,9 @@
 [submodule "libraries/react/react-native-web"]
 	path = libraries/react/react-native-web
 	url = https://github.com/react/react-native-web.git
+[submodule "libraries/126punith/react-native-pdf-jsi"]
+	path = libraries/126punith/react-native-pdf-jsi
+	url = https://github.com/126punith/react-native-pdf-jsi.git
+[submodule "libraries/BeTomorrow/react-native-file-logger"]
+	path = libraries/BeTomorrow/react-native-file-logger
+	url = https://github.com/BeTomorrow/react-native-file-logger.git
