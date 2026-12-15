@@ -1612,3 +1612,15 @@
 [submodule "libraries/BeTomorrow/react-native-file-logger"]
 	path = libraries/BeTomorrow/react-native-file-logger
 	url = https://github.com/BeTomorrow/react-native-file-logger.git
+[submodule "libraries/HichamELBSI/react-native-body-highlighter"]
+	path = libraries/HichamELBSI/react-native-body-highlighter
+	url = https://github.com/HichamELBSI/react-native-body-highlighter.git
+[submodule "libraries/nandorojo/dripsy"]
+	path = libraries/nandorojo/dripsy
+	url = https://github.com/nandorojo/dripsy.git
+[submodule "libraries/iou90/react-native-autoheight-webview"]
+	path = libraries/iou90/react-native-autoheight-webview
+	url = https://github.com/iou90/react-native-autoheight-webview.git
+[submodule "libraries/marlove/react-native-geocoding"]
+	path = libraries/marlove/react-native-geocoding
+	url = https://github.com/marlove/react-native-geocoding.git
