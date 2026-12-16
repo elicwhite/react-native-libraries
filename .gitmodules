@@ -1624,3 +1624,6 @@
 [submodule "libraries/marlove/react-native-geocoding"]
 	path = libraries/marlove/react-native-geocoding
 	url = https://github.com/marlove/react-native-geocoding.git
+[submodule "libraries/jsoendermann/rn-section-list-get-item-layout"]
+	path = libraries/jsoendermann/rn-section-list-get-item-layout
+	url = https://github.com/jsoendermann/rn-section-list-get-item-layout.git
