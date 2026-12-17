@@ -1627,3 +1627,9 @@
 [submodule "libraries/jsoendermann/rn-section-list-get-item-layout"]
 	path = libraries/jsoendermann/rn-section-list-get-item-layout
 	url = https://github.com/jsoendermann/rn-section-list-get-item-layout.git
+[submodule "libraries/Giphy/giphy-react-native-sdk"]
+	path = libraries/Giphy/giphy-react-native-sdk
+	url = https://github.com/Giphy/giphy-react-native-sdk.git
+[submodule "libraries/tradle/rn-nodeify"]
+	path = libraries/tradle/rn-nodeify
+	url = https://github.com/tradle/rn-nodeify.git
