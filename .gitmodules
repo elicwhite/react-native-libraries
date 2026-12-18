@@ -1633,3 +1633,6 @@
 [submodule "libraries/tradle/rn-nodeify"]
 	path = libraries/tradle/rn-nodeify
 	url = https://github.com/tradle/rn-nodeify.git
+[submodule "libraries/callstackincubator/react-native-harness"]
+	path = libraries/callstackincubator/react-native-harness
+	url = https://github.com/callstackincubator/react-native-harness.git
