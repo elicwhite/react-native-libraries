@@ -1636,3 +1636,6 @@
 [submodule "libraries/callstackincubator/react-native-harness"]
 	path = libraries/callstackincubator/react-native-harness
 	url = https://github.com/callstackincubator/react-native-harness.git
+[submodule "libraries/sbaiahmed1/react-native-blur"]
+	path = libraries/sbaiahmed1/react-native-blur
+	url = https://github.com/sbaiahmed1/react-native-blur.git
