@@ -1639,3 +1639,12 @@
 [submodule "libraries/sbaiahmed1/react-native-blur"]
 	path = libraries/sbaiahmed1/react-native-blur
 	url = https://github.com/sbaiahmed1/react-native-blur.git
+[submodule "libraries/gmi-software/react-native-better-pdf"]
+	path = libraries/gmi-software/react-native-better-pdf
+	url = https://github.com/gmi-software/react-native-better-pdf.git
+[submodule "libraries/appstack-tech/react-native-appstack-sdk"]
+	path = libraries/appstack-tech/react-native-appstack-sdk
+	url = https://github.com/appstack-tech/react-native-appstack-sdk.git
+[submodule "libraries/cloudcaptainai/helium-expo-sdk"]
+	path = libraries/cloudcaptainai/helium-expo-sdk
+	url = https://github.com/cloudcaptainai/helium-expo-sdk.git
