@@ -1648,3 +1648,6 @@
 [submodule "libraries/cloudcaptainai/helium-expo-sdk"]
 	path = libraries/cloudcaptainai/helium-expo-sdk
 	url = https://github.com/cloudcaptainai/helium-expo-sdk.git
+[submodule "libraries/crazycodeboy/react-native-easy-toast"]
+	path = libraries/crazycodeboy/react-native-easy-toast
+	url = https://github.com/crazycodeboy/react-native-easy-toast.git
