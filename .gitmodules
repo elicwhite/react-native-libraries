@@ -1654,3 +1654,9 @@
 [submodule "libraries/CleverTap/clevertap-react-native"]
 	path = libraries/CleverTap/clevertap-react-native
 	url = https://github.com/CleverTap/clevertap-react-native.git
+[submodule "libraries/skiniks/react-native-shiki-engine"]
+	path = libraries/skiniks/react-native-shiki-engine
+	url = https://github.com/skiniks/react-native-shiki-engine.git
+[submodule "libraries/callstackincubator/react-native-legal"]
+	path = libraries/callstackincubator/react-native-legal
+	url = https://github.com/callstackincubator/react-native-legal.git
