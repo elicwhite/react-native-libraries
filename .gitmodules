@@ -1660,3 +1660,6 @@
 [submodule "libraries/callstackincubator/react-native-legal"]
 	path = libraries/callstackincubator/react-native-legal
 	url = https://github.com/callstackincubator/react-native-legal.git
+[submodule "libraries/ReactVision/viro"]
+	path = libraries/ReactVision/viro
+	url = https://github.com/ReactVision/viro.git
