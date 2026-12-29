@@ -1663,3 +1663,6 @@
 [submodule "libraries/ReactVision/viro"]
 	path = libraries/ReactVision/viro
 	url = https://github.com/ReactVision/viro.git
+[submodule "libraries/margelo/graph"]
+	path = libraries/margelo/graph
+	url = https://github.com/margelo/graph.git
